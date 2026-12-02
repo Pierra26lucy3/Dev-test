@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pierra Lucy | My Personal Website</title>
+    <title> My Personal Website</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
@@ -77,11 +77,26 @@
 
         <section class="card" id="contact">
             <h2>Contact Me</h2>
-            <p>You can contact me through email.</p>
+            <form id="contactForm">
+                <label for="fullName">Full Name:</label>
+                <input type="text" id="fullName" placeholder="Enter your name">  
 
-            <a href="mailto:pierralucy261@gmail.com">
-                Send Me an Email
-            </a>
+                <label for="email">Email Address:</label>
+                <input type="email"id="email" placeholder="Enter your email">
+
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" placeholder="Enter your phone number">
+
+                <label for="subject">Subject:</label>
+                <input type="text" id="subject" placeholder="Enter subject">
+
+                <label for="message">Your message:</label>
+                <textarea id="message" placeholder="Write your message"></textarea>
+
+                <button type="submit">Send Message</button>
+
+                <p id="formMessage"></p>
+            </form>
         </section>
     </main>
     <footer>
