@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pierra Lucy | My Personal Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Pierra Lucy</h1>
+        <p>Welcome to My Website!</p>
+        <p class="subtitle">My journey into software development</p>
+    </header>
+    
+    <nav class="navbar">
+        <h2> My Portfolio</h2>
+        <div class="nav-links">
+         <a href="#about">About Me</a>
+        <a href="#languages">Programming Languages</a>
+        <a href="#goals">Learning Goals</a>
+        <a href="#contact">Contact Me</a>   
+        </div>
+    </nav>
+
+    <main>
+        <section id="greeting">
+            <h2>Say Hello!</h2>
+                <p>Enter your name below:</p>
+                <input
+                   type="text"
+                   id="visitorName"
+                   placeholder="Enter your name">
+                <button id="greetButton">
+                    Say Hello
+                </button>  
+                <p id="greetingMessage"></p> 
+        </section>
+        <section class ="card" id="about">
+            <h2>About Me</h2>
+            <p>
+                Hello! My name is Pierra Lucy.
+                I am a beginner software developer.
+                I enjoy learning technology and building websites.
+            </p>
+
+            <img src="images/puppy.jpg"
+                 alt="My puppy photograph"
+                 width="200">
+        </section>
+
+        <section class="card" id="languages">
+            <h2>Programming Languages I Want to Learn</h2>
+
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>Java</li>
+                <li>PHP</li>
+                <li>Dart</li>
+            </ul>
+        </section>
+
+        <section class="card" id="goals">
+            <h2>My Learning Goals</h2>
+
+            <ol>
+                <li>Become good at web development</li>
+                <li>Learn mobile app development</li>
+                <li>Build useful software projects</li>
+            </ol>
+        </section>
+
+        <section class="card" id="contact">
+            <h2>Contact Me</h2>
+            <p>You can contact me through email.</p>
+
+            <a href="mailto:pierralucy261@gmail.com">
+                Send Me an Email
+            </a>
+        </section>
+    </main>
+    <footer>
+        <p>&copy;2026 Pierra. All rights reserved</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
